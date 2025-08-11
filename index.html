@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8" />
+  <title>MyAdmin</title>
+</head>
+<body>
+  <div class="gradient-background"></div>
+
+  <!-- <div id="menuLateral" class="menu-lateral">
+    <a href="calendario.html">📅 Calendario</a>
+  </div> -->
+
+  <nav class="navbar">
+    <!-- <div class="menu-icon">&#9776;</div> -->
+    <div class="titulo">MyAdmin</div>
+  </nav>
+
+  <div id="formulario">
+    <input type="text" id="nuevaTarea" placeholder="Escribe una tarea..." />
+    <button id="btnAgregarTarea">Agregar Tarea</button>
+  </div>
+
+  <div id="tablero">
+    <div class="columna">
+      <h3>Pendientes</h3>
+      <div id="pendientes" class="zona-soltar"></div>
+    </div>
+    <div class="columna">
+      <h3>En Proceso</h3>
+      <div id="proceso" class="zona-soltar"></div>
+    </div>
+    <div class="columna">
+      <h3>Terminadas</h3>
+      <div id="terminadas" class="zona-soltar"></div>
+    </div>
+  </div>
+
+  <input type="file" id="fileInput" accept="image/*" style="display:none" />
+  
+  <div id="modalImagen">
+    <span id="cerrarModal">&times;</span>
+    <img id="imagenModal" src="" alt="Imagen ampliada" />
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
